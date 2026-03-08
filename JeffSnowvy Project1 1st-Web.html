@@ -1,0 +1,154 @@
+<!doctype html>
+
+<html>
+    <div class="top-ribbon">
+        <a onclick="showhome()"> Home </a>
+        <a href="https://www.settrade.com/th/home">News from Settrade</a>
+        <a onclick="showalert()"> Contact </a>
+    </div>
+
+<head>
+    <script>
+    function showhome() {
+
+        alert("Far from home please thing again :)")
+
+    }
+    function showalert() {
+
+        alert("Via E-mail: sakdipong.pan@gmail.com")
+
+    }
+    </script>
+    
+<style>
+    .top-ribbon {
+    background-color: #333; /* Background color */
+    position: fixed; /* Fix to top */
+    top: 0;
+    width: 100%;
+    overflow: hidden;
+    z-index: 1000; /* Ensures it stays on top */
+    }
+
+    .top-ribbon a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    }
+
+    .top-ribbon a:hover {
+    background-color: #ddd;
+    color: black;
+    }
+
+/* Schedule*/
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
+</style>
+
+        <center><h1> <br><br>   <strong> Welcome to Simple Investment Area </strong>   </h1> </center>
+        <center><h2 style="background-color:DodgerBlue;">Knowledge for Simple Investor  By JeffSnow </h2></center>
+        <style>
+            th{
+                color: brown;
+                font-size: 18px;
+            } 
+            body{
+                background-color: beige;
+            }
+
+
+            #roundCorners{
+                border-radius: 25px;
+                padding: 10px;
+                width: 120px;
+                height: 120px;
+                background: goldenrod;
+            }
+
+            
+            #Bluestatus{
+                color: blue;
+            }
+            #Greenstatus{
+                color: green;
+            }
+            #Redstatus{
+                color: red;
+            }
+
+        </style>
+</head>
+
+
+<body>
+        <center>   <img src="https://www.set.or.th/images/logo.png" height="100" width="150">   </center>
+        <center>   <img id="roundCorners" src="C:\Users\sakdi\OneDrive\Desktop\Jeff-Html_CSS_Project\OWNER_IMG.PNG" height="100" width="100">   </center>
+        <br>
+        <center><a href="https://www.set.or.th/th/home"> Teleport to SET (หย่อซายหย่อสูเด๋) </a></center>
+        <br>
+        
+
+        <center>
+
+    <table style="width:100%">
+    <tr>
+        <th>Stock Name</th>
+        <th>Market Price</th>
+        <th>Eastimated Price</th>
+        <th>Decision Plan</th>
+        <th>Final reaction</th>
+    </tr>
+    <tr>
+        <td>EGATTIF</td>
+        <td>20 $</td>
+        <td>25 $</td>
+        <td>Under-Price</td>
+        <td id="Greenstatus">Should BUY</td>
+    </tr>
+    <tr>
+        <td>Advanc</td>
+        <td>40 $</td>
+        <td>30 $</td>
+        <td>Over-Price</td>
+        <td id="Redstatus">Shouldn't BUY</td>
+        
+    </tr>
+    <tr>
+        <td>Huawei</td>
+        <td>30 $</td>
+        <td>30 $</td>
+        <td>Fair-Price</td>
+        <td id="Bluestatus">May BUY if other benefit(Non-Financial)</td>
+    </tr>
+
+    </table>
+        
+        </center>
+        <center></center>
+        <center></center>
+        <center></center>
+</body>
+
+
+</html>
